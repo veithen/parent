@@ -50,6 +50,7 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <project.scm.id>github</project.scm.id>
         <javaVersion>1.8</javaVersion>
+        <buildJavaVersion>21</buildJavaVersion>
         <jacoco.version>0.8.16</jacoco.version>
         <errorprone.version>2.53.0</errorprone.version>
         <nullaway.version>0.14.4</nullaway.version>
@@ -412,6 +413,9 @@
                                 <requireMavenVersion>
                                     <version>3.7.0</version>
                                 </requireMavenVersion>
+                                <requireJavaVersion>
+                                    <version>${buildJavaVersion}</version>
+                                </requireJavaVersion>
                                 <enforceBytecodeVersion>
                                     <maxJdkVersion>${javaVersion}</maxJdkVersion>
                                     <ignoredScopes>
