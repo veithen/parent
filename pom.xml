@@ -52,7 +52,7 @@
         <javaVersion>1.8</javaVersion>
         <buildJavaVersion>21</buildJavaVersion>
         <jacoco.version>0.8.16</jacoco.version>
-        <errorprone.version>2.53.0</errorprone.version>
+        <errorprone.version>2.54.0</errorprone.version>
         <nullaway.version>0.14.4</nullaway.version>
         <groovy.version>6.0.1</groovy.version>
         <surefire.version>3.7.0</surefire.version>
